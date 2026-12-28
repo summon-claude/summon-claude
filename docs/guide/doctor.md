@@ -45,7 +45,7 @@ Verifies your runtime environment:
 - Python version (3.12+ required)
 - `claude` CLI presence and version
 - `uv` availability
-- `gh` CLI (optional — needed for `--submit`)
+- `gh` CLI (optional — only used by `--submit`, which [no longer works](#submitting-a-report))
 - `sqlite3` CLI (optional)
 - Platform and summon-claude package version
 
@@ -157,7 +157,7 @@ The JSON structure:
 !!! warning "No longer available"
     summon-claude is [archived](../index.md), so its repository doesn't accept new issues and `--submit` fails. Use `--export` to save a report instead.
 
-`--submit` was built to send a redacted diagnostic report as a GitHub issue:
+Submit a redacted diagnostic report directly as a GitHub issue:
 
 ```{ .bash .notest }
 summon doctor --submit
