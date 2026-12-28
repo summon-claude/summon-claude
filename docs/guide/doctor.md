@@ -154,7 +154,10 @@ The JSON structure:
 
 ## Submitting a report
 
-Submit a redacted diagnostic report directly as a GitHub issue:
+!!! warning "No longer available"
+    summon-claude is [archived](../index.md), so its repository doesn't accept new issues and `--submit` fails. Use `--export` to save a report instead.
+
+`--submit` was built to send a redacted diagnostic report as a GitHub issue:
 
 ```{ .bash .notest }
 summon doctor --submit

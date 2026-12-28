@@ -1,6 +1,6 @@
 # Contributing to summon-claude
 
-Thank you for considering contributing to summon-claude!
+**This project is archived and no longer takes contributions.** Issues and pull requests are closed. The [README](README.md) says why. The setup below still works if you want to work on a fork.
 
 ## Quick Setup
 

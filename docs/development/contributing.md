@@ -1,5 +1,8 @@
 # Contributing
 
+!!! warning "No longer taking contributions"
+    summon-claude is [archived](../index.md). Issues and pull requests are closed. This guide stays here for anyone who wants to work on a fork.
+
 ## Prerequisites
 
 - **Python 3.12+** — required; summon-claude uses modern Python features

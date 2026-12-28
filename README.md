@@ -1,5 +1,13 @@
 # summon-claude
 
+> **This project is archived.** It works as it is, but it won't get new features, fixes or security updates.
+>
+> I built summon-claude to run Claude Code sessions from somewhere other than a terminal. [T3 Code](https://t3.codes) does that well now, so I no longer need a separate tool.
+>
+> My work on agents continues in Agent Director ([agent-director/platform](https://github.com/agent-director/platform)). It's an early prototype and a new project, not a drop-in replacement.
+>
+> Thank you to everyone who tried it.
+
 [![PyPI](https://img.shields.io/pypi/v/summon-claude)](https://pypi.org/project/summon-claude/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/summon-claude/summon-claude/actions/workflows/ci.yaml/badge.svg)](https://github.com/summon-claude/summon-claude/actions/workflows/ci.yaml)
@@ -39,7 +47,7 @@ Full documentation at **[summon-claude.github.io/summon-claude](https://summon-c
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and guidelines.
+This project is archived and no longer takes contributions. [CONTRIBUTING.md](CONTRIBUTING.md) still describes the development setup, in case you want to work on a fork.
 
 ## License
 

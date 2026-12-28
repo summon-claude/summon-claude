@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Deprecated
+
+- **Project archived** — summon-claude works as it is, but it won't get new features, fixes or security updates. The README and the docs home page say why and what comes next
+
 ### Added
 
 - **Workflow compliance auditing** — Global PM can query workflow instructions on demand via `get_workflow_instructions` MCP tool during scans, compare PM behavior against project rules, and send corrective messages for violations (#TBD)
