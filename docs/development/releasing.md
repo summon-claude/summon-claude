@@ -1,5 +1,8 @@
 # Release Process
 
+!!! warning "No further releases from this repository"
+    summon-claude is [archived](../index.md). This guide is kept for anyone who wants to work on a fork.
+
 ## Versioning
 
 Package version is derived from git tags via `hatch-vcs` — no manual version file to update.

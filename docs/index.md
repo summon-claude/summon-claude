@@ -1,5 +1,14 @@
 # summon-claude
 
+!!! warning "This project is archived"
+    It stays available as it is, but it won't get new features, fixes or security updates.
+
+    I built summon-claude to run Claude Code sessions from somewhere other than a terminal. [T3 Code](https://t3.codes) does that well now, so I no longer need a separate tool.
+
+    My work on agents continues in Agent Director ([agent-director/platform](https://github.com/agent-director/platform)). It's an early prototype and a new project, not a drop-in replacement.
+
+    Thank you to everyone who tried it.
+
 **Bridge Claude Code sessions to Slack channels**
 
 Run long-running AI agents in the background. Interact, review permissions, and receive responses — all without leaving Slack.

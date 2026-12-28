@@ -1,6 +1,6 @@
 # Contributing to summon-claude
 
-Thank you for considering contributing to summon-claude!
+**This project is archived and no longer takes contributions.** The [README](README.md) says why. The setup below is kept for anyone who wants to work on a fork.
 
 ## Quick Setup
 

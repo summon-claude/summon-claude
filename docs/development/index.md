@@ -1,6 +1,6 @@
 # Development
 
-Contribute to summon-claude.
+How summon-claude was developed. The project is [archived](../index.md) and no longer takes contributions.
 
 <div class="grid cards" markdown>
 

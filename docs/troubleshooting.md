@@ -498,4 +498,4 @@ If your issue isn't covered here:
 3. Run config validation: `summon config check`
 4. Check auth status across all providers: `summon auth status`
 5. Reset data or config if things are corrupted: `summon reset data` or `summon reset config`
-6. Open an issue at [github.com/summon-claude/summon-claude/issues](https://github.com/summon-claude/summon-claude/issues)
+6. Search the [existing issues](https://github.com/summon-claude/summon-claude/issues?q=is%3Aissue). The project is [archived](index.md), so you can't open new ones
