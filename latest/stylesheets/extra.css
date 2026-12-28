@@ -12,3 +12,12 @@
   background-color: var(--md-code-bg-color);
   border: 1px solid var(--md-default-fg-color--lighter);
 }
+
+/* Announcement banner: the default link color is too dark to read on the
+   banner's dark background in light mode. */
+.md-banner a,
+.md-banner a:hover,
+.md-banner a:focus {
+  color: inherit;
+  text-decoration: underline;
+}

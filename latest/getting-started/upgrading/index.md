@@ -1,5 +1,9 @@
 # Upgrading
 
+No further updates
+
+summon-claude is [archived](https://summon-claude.github.io/summon-claude/latest/index.md) and won't get new features, fixes or security updates. This page covers moving between existing releases.
+
 ## Auto-update notifications
 
 summon-claude checks for new versions at startup. When a newer version is available, it prints a notice:

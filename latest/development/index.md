@@ -1,6 +1,6 @@
 # Development
 
-Contribute to summon-claude.
+How summon-claude was developed. The project is [archived](https://summon-claude.github.io/summon-claude/latest/index.md) and no longer takes contributions.
 
 - **[Contributing](https://summon-claude.github.io/summon-claude/latest/development/contributing/index.md)**
 

@@ -2,6 +2,10 @@
 
 Auto-generated from Click command definitions.
 
+summon doctor --submit
+
+The project is [archived](https://summon-claude.github.io/summon-claude/latest/index.md), so `summon doctor --submit` [no longer works](https://summon-claude.github.io/summon-claude/latest/guide/doctor/#submitting-a-report). Use `--export` instead.
+
 ### summon
 
 Bridge Claude Code sessions to Slack channels.

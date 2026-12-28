@@ -87,6 +87,18 @@
     </div>
     <div data-md-component="announce">
       
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  <strong>This project is archived.</strong>
+  It stays available as it is, but it won't get new features, fixes or security updates.
+  <a href="../..">Read more</a>
+
+          </div>
+          
+        </aside>
+      
     </div>
     
       <div data-md-color-scheme="default" data-md-component="outdated" hidden>
@@ -2419,7 +2431,7 @@
 <li>Python version (3.12+ required)</li>
 <li><code>claude</code> CLI presence and version</li>
 <li><code>uv</code> availability</li>
-<li><code>gh</code> CLI (optional — needed for <code>--submit</code>)</li>
+<li><code>gh</code> CLI (optional — only used by <code>--submit</code>, which <a href="#submitting-a-report">no longer works</a>)</li>
 <li><code>sqlite3</code> CLI (optional)</li>
 <li>Platform and summon-claude package version</li>
 </ul>
@@ -2505,18 +2517,22 @@
 </code></pre></div>
 <hr />
 <h2 id="submitting-a-report">Submitting a report<a class="headerlink" href="#submitting-a-report" title="Permanent link">&para;</a></h2>
-<p>Submit a redacted diagnostic report directly as a GitHub issue:</p>
+<div class="admonition warning">
+<p class="admonition-title">No longer available</p>
+<p>summon-claude is <a href="../../">archived</a>, so its repository doesn't accept new issues and <code>--submit</code> fails. Use <code>--export</code> to save a report instead.</p>
+</div>
+<p>Before the project was archived, this submitted a redacted diagnostic report as a GitHub issue:</p>
 <div class="notest highlight"><pre><span></span><code>summon<span class="w"> </span>doctor<span class="w"> </span>--submit
 </code></pre></div>
-<p>This requires the <code>gh</code> CLI to be installed and authenticated. The command:</p>
+<p>It required the <code>gh</code> CLI to be installed and authenticated. The command:</p>
 <ol>
-<li>Runs all diagnostic checks</li>
-<li>Builds a Markdown report with full details</li>
-<li>Shows you the redacted report for review</li>
-<li>Asks for confirmation before submitting</li>
-<li>Creates an issue on the summon-claude repository</li>
+<li>Ran all diagnostic checks</li>
+<li>Built a Markdown report with full details</li>
+<li>Showed you the redacted report for review</li>
+<li>Asked for confirmation before submitting</li>
+<li>Created an issue on the summon-claude repository</li>
 </ol>
-<p><code>--submit</code> prints an error and skips submission in non-interactive mode (<code>--no-interactive</code>) to prevent accidental submissions.</p>
+<p>In non-interactive mode (<code>--no-interactive</code>), <code>--submit</code> printed an error and submitted nothing.</p>
 <hr />
 <h2 id="redaction">Redaction<a class="headerlink" href="#redaction" title="Permanent link">&para;</a></h2>
 <p>All doctor output — terminal, exports, and submissions — is automatically redacted. The redactor strips:</p>

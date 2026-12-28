@@ -609,4 +609,4 @@ If your issue isn't covered here:
 1. Run config validation: `summon config check`
 1. Check auth status across all providers: `summon auth status`
 1. Reset data or config if things are corrupted: `summon reset data` or `summon reset config`
-1. Open an issue at [github.com/summon-claude/summon-claude/issues](https://github.com/summon-claude/summon-claude/issues)
+1. Search the [existing issues](https://github.com/summon-claude/summon-claude/issues?q=is%3Aissue). The project is [archived](https://summon-claude.github.io/summon-claude/latest/index.md), so you can't open new ones

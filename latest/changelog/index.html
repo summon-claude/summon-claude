@@ -87,6 +87,18 @@
     </div>
     <div data-md-component="announce">
       
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  <strong>This project is archived.</strong>
+  It stays available as it is, but it won't get new features, fixes or security updates.
+  <a href="..">Read more</a>
+
+          </div>
+          
+        </aside>
+      
     </div>
     
       <div data-md-color-scheme="default" data-md-component="outdated" hidden>
@@ -1795,6 +1807,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#changed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changed
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1918,7 +1941,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#changed" class="md-nav__link">
+  <a href="#changed_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         Changed
@@ -1968,7 +1991,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#changed_1" class="md-nav__link">
+  <a href="#changed_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         Changed
@@ -2299,6 +2322,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#changed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changed
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2422,7 +2456,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#changed" class="md-nav__link">
+  <a href="#changed_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         Changed
@@ -2472,7 +2506,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#changed_1" class="md-nav__link">
+  <a href="#changed_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         Changed
@@ -2619,6 +2653,10 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 <ul>
 <li><strong>Workflow compliance auditing</strong> — Global PM can query workflow instructions on demand via <code>get_workflow_instructions</code> MCP tool during scans, compare PM behavior against project rules, and send corrective messages for violations (#TBD)</li>
 </ul>
+<h3 id="changed">Changed<a class="headerlink" href="#changed" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Project archived</strong> — summon-claude stays available as it is, but it won't get new features, fixes or security updates (#181)</li>
+</ul>
 <h2 id="100-2026-04-02"><a href="https://github.com/summon-claude/summon-claude/compare/v0.2.1...v1.0.0">1.0.0</a> - 2026-04-02<a class="headerlink" href="#100-2026-04-02" title="Permanent link">&para;</a></h2>
 <h3 id="added_1">Added<a class="headerlink" href="#added_1" title="Permanent link">&para;</a></h3>
 <h4 id="project-management">Project Management<a class="headerlink" href="#project-management" title="Permanent link">&para;</a></h4>
@@ -2699,7 +2737,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 <li><strong>Plugin skill discovery</strong> — <code>discover_plugin_skills()</code> in <code>config.py</code> enumerates installed Claude Code plugin skills. <code>register_plugin_skills()</code> in <code>commands.py</code> adds them as passthroughs with unambiguous short aliases (#34)</li>
 <li><strong>Documentation site</strong> — MkDocs Material documentation site at <a href="https://summon-claude.github.io/summon-claude/">summon-claude.github.io</a> with getting started guides, concept explainers, CLI reference, and development docs (#66)</li>
 </ul>
-<h3 id="changed">Changed<a class="headerlink" href="#changed" title="Permanent link">&para;</a></h3>
+<h3 id="changed_1">Changed<a class="headerlink" href="#changed_1" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Unified <code>$INCLUDE_GLOBAL</code> token</strong> — Replaced <code>$GLOBAL_WORKFLOW</code> with <code>$INCLUDE_GLOBAL</code> for consistency with lifecycle hooks. Both hooks and workflow instructions now use the same token (#64)</li>
 <li><strong>Channel prefix validation</strong> — <code>channel_prefix</code> now validated against Slack naming rules (lowercase alphanumeric, hyphens, underscores, non-empty) at both <code>config set</code> and startup time. Previously-accepted invalid prefixes (uppercase, spaces) are now rejected (#64)</li>
@@ -2725,7 +2763,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 <li><strong>M2 session lifecycle fixes</strong> — Various session startup, shutdown, and error handling improvements (#52)</li>
 </ul>
 <h2 id="021-2026-03-12"><a href="https://github.com/summon-claude/summon-claude/compare/v0.2.0...v0.2.1">0.2.1</a> - 2026-03-12<a class="headerlink" href="#021-2026-03-12" title="Permanent link">&para;</a></h2>
-<h3 id="changed_1">Changed<a class="headerlink" href="#changed_1" title="Permanent link">&para;</a></h3>
+<h3 id="changed_2">Changed<a class="headerlink" href="#changed_2" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Schema versioning and DB CLI</strong> — <code>summon db</code> subcommands: <code>status</code>, <code>vacuum</code>, <code>purge --older-than N --yes</code>. Migrations apply automatically on connect (#29)</li>
 <li><strong><code>update_status</code> field validation</strong> — <code>_UPDATABLE_FIELDS</code> frozenset guards which columns <code>update_status()</code> can modify; <code>_VALID_STATUSES</code> frozenset guards valid status values (#31)</li>

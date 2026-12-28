@@ -1,5 +1,9 @@
 # Release Process
 
+No further releases from this repository
+
+summon-claude is [archived](https://summon-claude.github.io/summon-claude/latest/index.md). This guide is kept for anyone who wants to work on a fork.
+
 ## Versioning
 
 Package version is derived from git tags via `hatch-vcs` — no manual version file to update.
