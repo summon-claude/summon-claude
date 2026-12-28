@@ -1,6 +1,6 @@
 # Upgrading
 
-!!! warning "No further updates planned"
+!!! warning "No further updates"
     summon-claude is [archived](../index.md) and won't get new features, fixes or security updates. This page covers moving between existing releases.
 
 ## Auto-update notifications

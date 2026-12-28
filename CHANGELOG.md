@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Deprecated
 
-- **Project archived** — summon-claude works as it is, but it won't get new features, fixes or security updates. The README and the docs home page say why and what comes next
+- **Project archived** — summon-claude works as it is, but it won't get new features, fixes or security updates. The README and the docs home page say why and what comes next (#181)
 
 ### Added
 
