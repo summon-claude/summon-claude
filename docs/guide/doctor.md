@@ -163,15 +163,15 @@ Before the project was archived, this submitted a redacted diagnostic report as 
 summon doctor --submit
 ```
 
-This requires the `gh` CLI to be installed and authenticated. The command:
+It required the `gh` CLI to be installed and authenticated. The command:
 
-1. Runs all diagnostic checks
-2. Builds a Markdown report with full details
-3. Shows you the redacted report for review
-4. Asks for confirmation before submitting
-5. Creates an issue on the summon-claude repository
+1. Ran all diagnostic checks
+2. Built a Markdown report with full details
+3. Showed you the redacted report for review
+4. Asked for confirmation before submitting
+5. Created an issue on the summon-claude repository
 
-`--submit` prints an error and skips submission in non-interactive mode (`--no-interactive`) to prevent accidental submissions.
+In non-interactive mode (`--no-interactive`), `--submit` printed an error and submitted nothing.
 
 ---
 

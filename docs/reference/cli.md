@@ -11,3 +11,6 @@ Auto-generated from Click command definitions.
 
 !!! note "Command Aliases"
     `summon s` is shorthand for `summon session`. `summon p` is shorthand for `summon project`.
+
+!!! warning "summon doctor --submit"
+    The project is [archived](../index.md), so `summon doctor --submit` [no longer works](../guide/doctor.md#submitting-a-report). Use `--export` instead.
