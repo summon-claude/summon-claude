@@ -1,6 +1,6 @@
 # summon-claude
 
-> **This project is archived.** It works as it is, but it won't get new features, fixes or security updates.
+> **This project is archived.** It stays available as it is, but it won't get new features, fixes or security updates.
 >
 > I built summon-claude to run Claude Code sessions from somewhere other than a terminal. [T3 Code](https://t3.codes) does that well now, so I no longer need a separate tool.
 >

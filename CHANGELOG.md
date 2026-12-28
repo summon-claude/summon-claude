@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- **Project archived** — summon-claude works as it is, but it won't get new features, fixes or security updates (#181)
+- **Project archived** — summon-claude stays available as it is, but it won't get new features, fixes or security updates (#181)
 
 ## [1.0.0] - 2026-04-02
 
