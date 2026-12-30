@@ -21,7 +21,7 @@ dependencies = [
     "packaging==26.4",
     "aiosqlite==0.22.1",
     "click==8.5.1",
-    "claude-agent-sdk==0.2.195",
+    "claude-agent-sdk==0.2.197",
     "pydantic-settings==2.16.4",
     "python-daemon==3.1.2",
     "slack-bolt==1.31.2",
